@@ -1,0 +1,44 @@
+[
+ {
+  "section": "fame",
+  "type": "image",
+  "src": "machelle.jpg",
+  "title": "Machelle Abekah",
+  "sub": "Class Captain"
+ },
+ {
+  "section": "fame",
+  "type": "image",
+  "src": "codex.jpg",
+  "title": "Codex",
+  "sub": ""
+ },
+ {
+  "section": "fame",
+  "type": "image",
+  "src": "ransford.jpg",
+  "title": "Ransford",
+  "sub": "Class Celebrity"
+ },
+ {
+  "section": "fame",
+  "type": "image",
+  "src": "godfred.jpg",
+  "title": "Godfred",
+  "sub": "The Leader"
+ },
+ {
+  "section": "fan",
+  "type": "video",
+  "src": "celeb.mp4",
+  "title": "Celeb at work",
+  "sub": ""
+ },
+ {
+  "section": "fan",
+  "type": "video",
+  "src": "leader.mp4",
+  "title": "The Leader",
+  "sub": ""
+ }
+]
